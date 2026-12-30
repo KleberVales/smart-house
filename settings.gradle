@@ -1,1 +1,3 @@
 rootProject.name = 'smart-house-01'
+
+include 'service-family'
